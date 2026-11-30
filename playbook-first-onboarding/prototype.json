@@ -1,0 +1,21 @@
+{
+  "slug": "playbook-first-onboarding",
+  "name": "Playbook-first onboarding (UAT)",
+  "hypothesis": "We believe new orgs will get their team set up faster if they start from a playbook, guided by a setup wizard and checklist.",
+  "outcome": "New orgs map a workflow and deploy its playbook to their team in their first session.",
+  "owner": "apostleGit",
+  "deployedAt": "2026-11-30T23:39:56.401Z",
+  "expiresAt": "2026-12-30T23:39:56.401Z",
+  "url": "https://uat-testing.d12p9v8cq1p0y3.amplifyapp.com/",
+  "pr": "https://github.com/ColabCohorts/colab-os-hub/pull/45",
+  "entries": [
+    {
+      "label": "Open",
+      "path": ""
+    }
+  ],
+  "devices": [
+    "desktop"
+  ],
+  "preview": "preview.png"
+}
