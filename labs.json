@@ -1,7 +1,7 @@
 {
   "format": "pdlc-studio/labs",
   "version": 1,
-  "updatedAt": "2026-12-01T03:27:50.741Z",
+  "updatedAt": "2026-12-01T03:51:53.908Z",
   "prototypes": [
     {
       "slug": "playbook-first-onboarding",
@@ -9,8 +9,7 @@
       "hypothesis": "We believe new orgs will get their team set up faster if they start from a playbook, guided by a setup wizard and checklist.",
       "outcome": "New orgs map a workflow and deploy its playbook to their team in their first session.",
       "owner": "apostleGit",
-      "deployedAt": "2026-12-01T03:27:50.741Z",
-      "expiresAt": "2026-12-31T03:27:50.741Z",
+      "deployedAt": "2026-12-01T03:51:53.908Z",
       "url": "https://uat-testing.d12p9v8cq1p0y3.amplifyapp.com/",
       "pr": "https://github.com/ColabCohorts/colab-os-hub/pull/45",
       "entries": [
